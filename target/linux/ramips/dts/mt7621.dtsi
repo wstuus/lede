@@ -77,6 +77,7 @@
 		gpio: gpio@600 {
 			#gpio-cells = <2>;
 			#interrupt-cells = <2>;
+			#address-cells = <1>;
 			compatible = "mediatek,mt7621-gpio";
 			gpio-controller;
 			interrupt-controller;
@@ -592,6 +593,8 @@
 		status = "disabled";
 
 		port@5 {
+			#address-cells = <1>;
+			#size-cells = <0>;
 			compatible = "mediatek,mt753x-port";
 			reg = <5>;
 			phy-mode = "rgmii";
@@ -603,6 +606,8 @@
 		};
 
 		port@6 {
+			#address-cells = <1>;
+			#size-cells = <0>;
 			compatible = "mediatek,mt753x-port";
 			reg = <6>;
 			phy-mode = "rgmii";
