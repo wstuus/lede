@@ -6,13 +6,6 @@
 #include <dt-bindings/input/input.h>
 
 / {
-	aliases {
-		led-boot = &led_status_yellow;
-		led-failsafe = &led_status_yellow;
-		led-running = &led_status_blue;
-		led-upgrade = &led_status_yellow;
-		label-mac-device = &wan;
-	};
 
 	chosen {
 		bootargs = "console=ttyS0,115200n8";
@@ -154,6 +147,14 @@
 			nvmem-cell-names = "mac-address";
 		};
 	};
+};
+
+aliases {
+		led-boot = &led_status_yellow;
+		led-failsafe = &led_status_yellow;
+		led-running = &led_status_blue;
+		led-upgrade = &led_status_yellow;
+		label-mac-device = &wan;
 };
 
 &state_default {
